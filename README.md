@@ -1,4 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ayush! 👋
+
+I am a CSE student and aspiring software developer.
+
+### 🛠 Tech Stack
+* **Languages:** C++, Python, HTML/CSS
+* **Interests:** Frontend Development, Problem Solving, and Gaming
+
+### 🔭 I’m currently working on
+* Improving my coding skills before starting my B.Tech.
+* Exploring web development.
+
+### ⚡ Fun Fact
+* I'm a big fan of AAA gaming titles and building PC setups.
 
 <!--
 **rk5535710-hue/rk5535710-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
